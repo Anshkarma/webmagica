@@ -104,10 +104,10 @@ serviceMethodMappings.put(pathAnnotation.value(),m);
 if(serviceMethodMappings.size()>0)
 {
 webMagicaServiceMapping=new WebMagicaServiceMapping(); 
-webMagicaServiceMapping.webMagicaServiceClass=c;
-webMagicaServiceMapping.cacheIt=cacheIt; 
-webMagicaServiceMapping.serviceMethodMappings=serviceMethodMappings; 
-webMagicaServiceMapping.pathLength=webMagicaServicePath.length(); 
+webMagicaServiceMapping.setServiceClass(c);
+webMagicaServiceMapping.setCacheIt(cacheIt); 
+webMagicaServiceMapping.setWebMagicaServiceMap(serviceMethodMappings); 
+webMagicaServiceMapping.setPathLength(webMagicaServicePath.length()); 
 for(Map.Entry<String,Method> entry:serviceMethodMappings.entrySet())
 {
 map.put(webMagicaServicePath+entry.getKey(),webMagicaServiceMapping);

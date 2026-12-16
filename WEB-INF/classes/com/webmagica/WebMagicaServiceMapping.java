@@ -2,13 +2,14 @@ package com.webmagica;
 
 import java.util.*;
 import java.lang.reflect.*;
+
 public class WebMagicaServiceMapping{
 
-private Class serviceClass;
-private Object serviceObject;
-private boolean cacheIt;
-private Map<String,Method> webMagicaServiceMap;
-private int pathLength;
+ Class serviceClass;
+Object serviceObject;
+ boolean cacheIt;
+ Map<String,Method> webMagicaServiceMap;
+ int pathLength;
 
 public WebMagicaServiceMapping()
 {
